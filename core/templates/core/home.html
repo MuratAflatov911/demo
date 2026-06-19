@@ -1,0 +1,13 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<div id="fitCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+  <div class="carousel-inner rounded-4 shadow-sm">
+    <div class="carousel-item active bg-dark text-white p-5"><h1 class="display-5 fw-bold">FitTime рядом</h1><p>Онлайн-запись на тренировки без звонков и очередей.</p></div>
+    <div class="carousel-item bg-success text-white p-5"><h2>Пробное занятие</h2><p>Выберите первичное посещение и познакомьтесь с клубом.</p></div>
+    <div class="carousel-item bg-light p-5"><h2>Удобное расписание</h2><p>Кардио, йога, силовые и персональные тренировки.</p></div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#fitCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+  <button class="carousel-control-next" type="button" data-bs-target="#fitCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+</div>
+<div class="d-grid gap-2 d-sm-flex"><a class="btn btn-fit btn-lg" href="{% url 'register' %}">Начать</a><a class="btn btn-outline-success btn-lg" href="{% url 'login' %}">Уже есть аккаунт</a></div>
+{% endblock %}
