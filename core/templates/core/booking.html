@@ -1,0 +1,2 @@
+{% extends 'core/base.html' %}
+{% block content %}<div class="card shadow-sm"><div class="card-body"><h1 class="h3 mb-3">Оформление записи</h1><form method="post">{% csrf_token %}{% include 'core/form_fields.html' %}<button class="btn btn-success w-100">Записаться</button></form></div></div>{% endblock %}
